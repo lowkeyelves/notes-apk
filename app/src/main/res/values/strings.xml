@@ -3,8 +3,8 @@
 
     <!-- 去 Google Cloud Console 建一个 OAuth Client (类型选 Android 或 TV/桌面均可，
          这里用 TV/桌面客户端类型走 PKCE 更省事)，把 client id 填在这 -->
-    <string name="google_client_id">YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com</string>
-    <string name="google_client_secret">YOUR_GOOGLE_CLIENT_SECRET</string>
+    <string name="google_client_id">241748530462-kh6phintg79963q9m4jol7dpv5kbekcm.apps.googleusercontent.com</string>
+    <string name="google_client_secret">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</string>
 
     <!-- 去 Azure Portal → App registrations 建一个应用，Redirect URI 类型选 "Mobile and desktop applications" -->
     <string name="ms_client_id">YOUR_MICROSOFT_APPLICATION_CLIENT_ID</string>
