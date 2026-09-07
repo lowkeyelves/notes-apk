@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">便签</string>
+
+    <!-- 去 Google Cloud Console 建一个 OAuth Client (类型选 Android 或 TV/桌面均可，
+         这里用 TV/桌面客户端类型走 PKCE 更省事)，把 client id 填在这 -->
+    <string name="google_client_id">YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com</string>
+    <string name="google_client_secret">YOUR_GOOGLE_CLIENT_SECRET</string>
+
+    <!-- 去 Azure Portal → App registrations 建一个应用，Redirect URI 类型选 "Mobile and desktop applications" -->
+    <string name="ms_client_id">YOUR_MICROSOFT_APPLICATION_CLIENT_ID</string>
+
+    <string name="oauth_redirect_uri">notes-oauth://callback</string>
+</resources>
